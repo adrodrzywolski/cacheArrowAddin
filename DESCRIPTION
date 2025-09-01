@@ -1,0 +1,9 @@
+Package: cacheArrowAddin
+Title: Insert cache arrows
+Version: 0.0.1
+Description: RStudio addins to insert %<-%, %->% and %->deps% operators.
+Authors@R: person("Adrian Odrzywolski", "Dev", email = "you@example.com", role = c("aut","cre"))
+License: MIT
+Encoding: UTF-8
+Depends: R (>= 4.0)
+Imports: rstudioapi

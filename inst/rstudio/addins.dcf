@@ -1,0 +1,14 @@
+Name: Insert Cache Arrow
+Description: Insert the %->% operator
+Binding: insert_cache_arrow
+Interactive: false
+
+Name: Insert Cache Arrow Left
+Description: Insert the %<-% operator
+Binding: insert_cache_arrow_left
+Interactive: false
+
+Name: Insert Cache Arrow (deps)
+Description: Insert the %->deps% operator
+Binding: insert_cache_arrow_deps
+Interactive: false
